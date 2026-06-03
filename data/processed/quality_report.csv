@@ -1,0 +1,8 @@
+check,description,total,passed,failed,pass_rate,status
+NOT NULL: email,Every customer must have an email address,730,729,1,0.9986,PASS
+NOT NULL: first_name,Every customer must have a first name,730,730,0,1.0,PASS
+NOT NULL: region,Every customer must be assigned to a region for campaign segmentation,730,692,38,0.9479,FAIL
+UNIQUE: email,Emails must be unique after deduplication,729,728,1,0.9986,PASS
+REGEX: email,Emails must be in valid format,729,726,3,0.9959,PASS
+VALUES IN SET: region,"Region must be US, EU, or APAC",692,692,0,1.0,PASS
+DATE RANGE: registration_date,Registration dates must be between 2010 and today,716,716,0,1.0,PASS

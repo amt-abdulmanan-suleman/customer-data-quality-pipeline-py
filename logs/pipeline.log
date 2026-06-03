@@ -1,0 +1,188 @@
+2026-05-28 18:51:29,176 [INFO] Generated website CSV: 1020 records
+2026-05-28 18:51:29,428 [INFO] Generated CRM JSON: 500 records
+2026-05-28 18:51:29,545 [INFO] Generated ERP fixed-width: 250 records
+2026-05-28 18:51:29,549 [INFO] Synthetic data generation complete.
+2026-06-01 22:51:56,523 [INFO] ============================================================
+2026-06-01 22:51:56,532 [INFO] SHOPSTREAM CUSTOMER DATA QUALITY PIPELINE
+2026-06-01 22:51:56,538 [INFO] Run started: 2026-06-01T22:51:56.523167
+2026-06-01 22:51:56,569 [INFO] ============================================================
+2026-06-01 22:51:56,578 [INFO] ============================================================
+2026-06-01 22:51:56,579 [INFO] STEP 1: Data Ingestion
+2026-06-01 22:51:56,582 [INFO] Ingesting website CSV: data\raw\website_customers.csv
+2026-06-01 22:58:07,221 [INFO] ============================================================
+2026-06-01 22:58:07,224 [INFO] SHOPSTREAM CUSTOMER DATA QUALITY PIPELINE
+2026-06-01 22:58:07,225 [INFO] Run started: 2026-06-01T22:58:07.221523
+2026-06-01 22:58:07,225 [INFO] ============================================================
+2026-06-01 22:58:07,226 [INFO] ============================================================
+2026-06-01 22:58:07,226 [INFO] STEP 1: Data Ingestion
+2026-06-01 22:58:07,227 [INFO] Ingesting website CSV: data\raw\website_customers.csv
+2026-06-01 22:58:24,961 [INFO] ============================================================
+2026-06-01 22:58:24,965 [INFO] SHOPSTREAM CUSTOMER DATA QUALITY PIPELINE
+2026-06-01 22:58:24,966 [INFO] Run started: 2026-06-01T22:58:24.961244
+2026-06-01 22:58:24,967 [INFO] ============================================================
+2026-06-01 22:58:24,968 [INFO] ============================================================
+2026-06-01 22:58:24,968 [INFO] STEP 1: Data Ingestion
+2026-06-01 22:58:24,969 [INFO] Ingesting website CSV: data\raw\website_customers.csv
+2026-06-01 22:58:25,016 [INFO] Ingesting website CSV: Index(['customeremail', 'first_name', 'last_name', 'phone', 'region',
+       'registration_date', 'opt_out'],
+      dtype='str')
+2026-06-01 22:59:39,636 [INFO] ============================================================
+2026-06-01 22:59:39,641 [INFO] SHOPSTREAM CUSTOMER DATA QUALITY PIPELINE
+2026-06-01 22:59:39,641 [INFO] Run started: 2026-06-01T22:59:39.636004
+2026-06-01 22:59:39,642 [INFO] ============================================================
+2026-06-01 22:59:39,642 [INFO] ============================================================
+2026-06-01 22:59:39,643 [INFO] STEP 1: Data Ingestion
+2026-06-01 22:59:39,643 [INFO] Ingesting website CSV: data\raw\website_customers.csv
+2026-06-01 22:59:39,721 [INFO] Ingesting website CSV: Index(['email', 'first_name', 'last_name', 'phone', 'region',
+       'registration_date', 'opt_out'],
+      dtype='str')
+2026-06-01 22:59:39,754 [INFO]   Removed 20 test accounts
+2026-06-01 22:59:39,756 [INFO]   Ingested 1000 records from website CSV
+2026-06-01 22:59:39,761 [INFO] Ingesting CRM JSON: data\raw\crm_export.json
+2026-06-01 22:59:39,812 [INFO]   Ingested 500 records from CRM JSON
+2026-06-01 22:59:39,816 [INFO] Ingesting ERP fixed-width: data\raw\erp_customers.txt
+2026-06-01 23:05:49,651 [INFO] ============================================================
+2026-06-01 23:05:49,651 [INFO] SHOPSTREAM CUSTOMER DATA QUALITY PIPELINE
+2026-06-01 23:05:49,652 [INFO] Run started: 2026-06-01T23:05:49.650538
+2026-06-01 23:05:49,652 [INFO] ============================================================
+2026-06-01 23:05:49,652 [INFO] ============================================================
+2026-06-01 23:05:49,653 [INFO] STEP 1: Data Ingestion
+2026-06-01 23:05:49,653 [INFO] Ingesting website CSV: data\raw\website_customers.csv
+2026-06-01 23:05:49,733 [INFO]   Removed 20 test accounts
+2026-06-01 23:05:49,735 [INFO]   Ingested 1000 records from website CSV
+2026-06-01 23:05:49,739 [INFO] Ingesting CRM JSON: data\raw\crm_export.json
+2026-06-01 23:05:49,783 [INFO]   Ingested 500 records from CRM JSON
+2026-06-01 23:05:49,787 [INFO] Ingesting ERP fixed-width: data\raw\erp_customers.txt
+2026-06-01 23:05:49,820 [INFO]   Ingested 250 records from ERP
+2026-06-01 23:05:49,835 [INFO] Total records combined: 1750
+2026-06-01 23:05:49,850 [INFO]   website: 1000 records
+2026-06-01 23:05:49,855 [INFO]   crm: 500 records
+2026-06-01 23:05:49,859 [INFO]   erp: 250 records
+2026-06-01 23:05:49,870 [INFO] STEP 2: Cleaning & Standardization
+2026-06-01 23:05:49,954 [INFO]   Invalid emails: 4
+2026-06-01 23:05:49,957 [INFO]   Null regions after standardization: 264
+2026-06-01 23:05:49,957 [INFO]   Records after cleaning: 1750
+2026-06-01 23:05:49,958 [INFO] STEP 3: Deduplication
+2026-06-01 23:05:54,767 [INFO]   Records before deduplication: 1750
+2026-06-01 23:05:54,768 [INFO]   Duplicate records removed: 1020
+2026-06-01 23:05:54,773 [INFO]   Records after deduplication: 730
+2026-06-01 23:05:54,782 [INFO] STEP 4: Quality Validation
+2026-06-01 23:05:54,823 [INFO] ============================================================
+2026-06-01 23:05:54,828 [INFO] DATA QUALITY REPORT
+2026-06-01 23:05:54,829 [INFO] ============================================================
+2026-06-01 23:05:55,114 [INFO] ============================================================
+2026-06-01 23:05:55,129 [INFO] ============================================================
+2026-06-01 23:05:55,130 [INFO] STEP 5: Generating EDA visualization...
+2026-06-01 23:06:00,149 [INFO]   EDA report saved: data\processed\customer_quality_report.png
+2026-06-01 23:06:00,153 [INFO] STEP 6: Exporting Results
+2026-06-01 23:16:39,255 [INFO] ============================================================
+2026-06-01 23:16:39,256 [INFO] STEP 1: Data Ingestion
+2026-06-01 23:16:39,256 [INFO] Ingesting website CSV: data\raw\website_customers.csv
+2026-06-01 23:16:39,313 [INFO]   Removed 20 test accounts
+2026-06-01 23:16:39,315 [INFO]   Ingested 1000 records from website CSV
+2026-06-01 23:16:39,318 [INFO] Ingesting CRM JSON: data\raw\crm_export.json
+2026-06-01 23:16:39,355 [INFO]   Ingested 500 records from CRM JSON
+2026-06-01 23:16:39,361 [INFO] Ingesting ERP fixed-width: data\raw\erp_customers.txt
+2026-06-01 23:16:39,395 [INFO]   Ingested 250 records from ERP
+2026-06-01 23:16:39,402 [INFO] Total records combined: 1750
+2026-06-01 23:16:39,405 [INFO]   website: 1000 records
+2026-06-01 23:16:39,407 [INFO]   crm: 500 records
+2026-06-01 23:16:39,409 [INFO]   erp: 250 records
+2026-06-01 23:16:39,409 [INFO] STEP 2: Cleaning & Standardization
+2026-06-01 23:16:39,452 [INFO]   Invalid emails: 4
+2026-06-01 23:16:39,452 [INFO]   Null regions after standardization: 264
+2026-06-01 23:16:39,452 [INFO]   Records after cleaning: 1750
+2026-06-01 23:16:39,452 [INFO] STEP 3: Deduplication
+2026-06-01 23:16:44,214 [INFO]   Records before deduplication: 1750
+2026-06-01 23:16:44,214 [INFO]   Duplicate records removed: 1020
+2026-06-01 23:16:44,215 [INFO]   Records after deduplication: 730
+2026-06-01 23:16:56,110 [INFO] ============================================================
+2026-06-01 23:16:56,111 [INFO] STEP 1: Data Ingestion
+2026-06-01 23:16:56,111 [INFO] Ingesting website CSV: data\raw\website_customers.csv
+2026-06-01 23:16:56,207 [INFO]   Removed 20 test accounts
+2026-06-01 23:16:56,209 [INFO]   Ingested 1000 records from website CSV
+2026-06-01 23:16:56,212 [INFO] Ingesting CRM JSON: data\raw\crm_export.json
+2026-06-01 23:16:56,249 [INFO]   Ingested 500 records from CRM JSON
+2026-06-01 23:16:56,256 [INFO] Ingesting ERP fixed-width: data\raw\erp_customers.txt
+2026-06-01 23:16:56,280 [INFO]   Ingested 250 records from ERP
+2026-06-01 23:16:56,286 [INFO] Total records combined: 1750
+2026-06-01 23:16:56,289 [INFO]   website: 1000 records
+2026-06-01 23:16:56,290 [INFO]   crm: 500 records
+2026-06-01 23:16:56,292 [INFO]   erp: 250 records
+2026-06-01 23:16:56,292 [INFO] STEP 2: Cleaning & Standardization
+2026-06-01 23:16:56,334 [INFO]   Invalid emails: 4
+2026-06-01 23:16:56,338 [INFO]   Null regions after standardization: 264
+2026-06-01 23:16:56,339 [INFO]   Records after cleaning: 1750
+2026-06-01 23:16:56,339 [INFO] STEP 3: Deduplication
+2026-06-01 23:17:00,602 [INFO]   Records before deduplication: 1750
+2026-06-01 23:17:00,602 [INFO]   Duplicate records removed: 1020
+2026-06-01 23:17:00,603 [INFO]   Records after deduplication: 730
+2026-06-01 23:20:24,484 [INFO] STEP 3: Deduplication
+2026-06-01 23:20:24,533 [INFO]   Records before deduplication: 3
+2026-06-01 23:20:24,533 [INFO]   Duplicate records removed: 1
+2026-06-01 23:20:24,533 [INFO]   Records after deduplication: 2
+2026-06-01 23:20:46,775 [INFO] STEP 3: Deduplication
+2026-06-01 23:20:46,809 [INFO]   Records before deduplication: 3
+2026-06-01 23:20:46,810 [INFO]   Duplicate records removed: 1
+2026-06-01 23:20:46,810 [INFO]   Records after deduplication: 2
+2026-06-01 23:22:11,192 [INFO] STEP 3: Deduplication
+2026-06-01 23:22:11,294 [INFO]   Records before deduplication: 3
+2026-06-01 23:22:11,295 [INFO]   Duplicate records removed: 1
+2026-06-01 23:22:11,296 [INFO]   Records after deduplication: 2
+2026-06-01 23:22:23,134 [INFO] ============================================================
+2026-06-01 23:22:23,134 [INFO] SHOPSTREAM CUSTOMER DATA QUALITY PIPELINE
+2026-06-01 23:22:23,135 [INFO] Run started: 2026-06-01T23:22:23.134285
+2026-06-01 23:22:23,135 [INFO] ============================================================
+2026-06-01 23:22:23,135 [INFO] ============================================================
+2026-06-01 23:22:23,135 [INFO] STEP 1: Data Ingestion
+2026-06-01 23:22:23,136 [INFO] Ingesting website CSV: data\raw\website_customers.csv
+2026-06-01 23:22:23,191 [INFO]   Removed 20 test accounts
+2026-06-01 23:22:23,193 [INFO]   Ingested 1000 records from website CSV
+2026-06-01 23:22:23,197 [INFO] Ingesting CRM JSON: data\raw\crm_export.json
+2026-06-01 23:22:23,224 [INFO]   Ingested 500 records from CRM JSON
+2026-06-01 23:22:23,228 [INFO] Ingesting ERP fixed-width: data\raw\erp_customers.txt
+2026-06-01 23:22:23,254 [INFO]   Ingested 250 records from ERP
+2026-06-01 23:22:23,262 [INFO] Total records combined: 1750
+2026-06-01 23:22:23,265 [INFO]   website: 1000 records
+2026-06-01 23:22:23,267 [INFO]   crm: 500 records
+2026-06-01 23:22:23,268 [INFO]   erp: 250 records
+2026-06-01 23:22:23,269 [INFO] STEP 2: Cleaning & Standardization
+2026-06-01 23:22:23,314 [INFO]   Invalid emails: 4
+2026-06-01 23:22:23,314 [INFO]   Null regions after standardization: 264
+2026-06-01 23:22:23,314 [INFO]   Records after cleaning: 1750
+2026-06-01 23:22:23,314 [INFO] STEP 3: Deduplication
+2026-06-01 23:22:28,813 [INFO]   Records before deduplication: 1750
+2026-06-01 23:22:28,813 [INFO]   Duplicate records removed: 1020
+2026-06-01 23:22:28,813 [INFO]   Records after deduplication: 730
+2026-06-01 23:22:28,814 [INFO] STEP 4: Quality Validation
+2026-06-01 23:22:28,826 [INFO] ============================================================
+2026-06-01 23:22:28,826 [INFO] DATA QUALITY REPORT
+2026-06-01 23:22:28,826 [INFO] ============================================================
+2026-06-01 23:22:28,827 [INFO]   [PASS] NOT NULL: email: 99.9% (1 failed of 730)
+2026-06-01 23:22:28,827 [INFO]   [PASS] NOT NULL: first_name: 100.0% (0 failed of 730)
+2026-06-01 23:22:28,827 [INFO]   [FAIL] NOT NULL: region: 94.8% (38 failed of 730)
+2026-06-01 23:22:28,828 [INFO]   [PASS] UNIQUE: email: 99.9% (1 failed of 729)
+2026-06-01 23:22:28,828 [INFO]   [PASS] REGEX: email: 99.6% (3 failed of 729)
+2026-06-01 23:22:28,829 [INFO]   [PASS] VALUES IN SET: region: 100.0% (0 failed of 692)
+2026-06-01 23:22:28,829 [INFO]   [PASS] DATE RANGE: registration_date: 100.0% (0 failed of 716)
+2026-06-01 23:22:28,832 [INFO] ============================================================
+2026-06-01 23:22:28,832 [INFO]   OVERALL: SOME CHECKS FAILED
+2026-06-01 23:22:28,833 [INFO] ============================================================
+2026-06-01 23:22:28,833 [INFO] STEP 5: Generating EDA visualization...
+2026-06-01 23:22:32,259 [INFO]   EDA report saved: data\processed\customer_quality_report.png
+2026-06-01 23:22:32,260 [INFO] STEP 6: Exporting Results
+2026-06-01 23:22:32,512 [INFO]   Parquet export: data\processed\golden_customers.parquet (17.8 KB)
+2026-06-01 23:22:32,592 [INFO]   CSV export: data\processed\golden_customers.csv
+2026-06-01 23:22:32,598 [INFO]   Quality report: data\processed\quality_report.csv
+2026-06-01 23:22:32,599 [INFO] ============================================================
+2026-06-01 23:22:32,599 [INFO] PIPELINE COMPLETE
+2026-06-01 23:22:32,599 [INFO]   Input records:          1,750
+2026-06-01 23:22:32,599 [INFO]   Output (golden) records:730
+2026-06-01 23:22:32,599 [INFO]   Duplicates removed:     1,020
+2026-06-01 23:22:32,600 [INFO]   Quality checks passed:  6/7
+2026-06-01 23:22:32,601 [INFO]   Duration:               9.5s
+2026-06-01 23:22:32,601 [INFO] ============================================================
+2026-06-03 07:05:55,304 [INFO] STEP 3: Deduplication
+2026-06-03 07:05:55,358 [INFO]   Records before deduplication: 3
+2026-06-03 07:05:55,358 [INFO]   Duplicate records removed: 1
+2026-06-03 07:05:55,358 [INFO]   Records after deduplication: 2
